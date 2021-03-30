@@ -1,0 +1,4 @@
+**FR1** Relevant information about deliveries shall be stored.
+**FR2** Information will be able to be displayed in the app.
+
+**NFR1** there will be a seamless integration of data saving/retrieval.
