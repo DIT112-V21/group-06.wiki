@@ -1,6 +1,9 @@
 **R1** Final Documentation delivered
+
 **R2** Readme.md finalized
+
 **R3** Demo video finished
+
 
 **NFR1** The system shall be free of major bugs.
 
