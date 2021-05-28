@@ -2,6 +2,6 @@
 
 **FR2** Information will be able to be displayed in the app.
 
-**FR3** User information from the app will be stored in the database
+**FR3** User information from the app shall be stored in the database.
 
-**NFR1** there will be a seamless integration of data saving/retrieval.
+**NFR1** There shall be a seamless integration of data saving/retrieval.
