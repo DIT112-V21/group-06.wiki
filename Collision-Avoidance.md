@@ -1,4 +1,4 @@
-The car avoids objects with the help of our collision detector implementasion. 
+The car avoids objects with the help of our collision detection implementation. 
 
 **FR1** The car shall detect collisions.
 
