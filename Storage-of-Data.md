@@ -1,4 +1,4 @@
-All date is storred to a very secure database wich is atm is a freetrial version because no funding as been sent out from investors or teachers.
+All date is storred to a very secure database wich is atm is a freetrial version because no funding has been sent out from investors or teachers.
 
 **FR1** Relevant information about deliveries shall be stored.
 
